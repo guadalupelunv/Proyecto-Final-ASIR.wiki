@@ -1,6 +1,6 @@
 # 6. Implantación
 
-Aquí se realizará un resumen de la implantación, el manual completo del despliegue e implantación está en [Manual Despliegue](Manual_Despliegue.md)
+Aquí se realizará un resumen de la implantación, el manual completo del despliegue e implantación está en [Manual Despliegue](https://github.com/guadalupelunv/Proyecto-Final-ASIR/wiki/Manual_Despliegue)
 
 Para empezar partimos de una VPC ya creada llamada LabVPC, su bloque CIDR es 10.16.0.0/16, tiene dos zonas de disponibilidad a y b y tendrá 2 subredes públicas y 2 subredes privadas. Las subredes públicas saldrán a Internet a través de una gateway de Internet.
 
